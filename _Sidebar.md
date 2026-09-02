@@ -2,5 +2,5 @@
 
 ### Runtime Localization
 
-- [English](Runtime-Localization-English)
+- [English documentation](English-documentation)
 - [Polska dokumentacja](Polska-dokumentacja)

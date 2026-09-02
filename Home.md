@@ -1,1 +1,8 @@
-Welcome to the OpenMW-Runtime-Localization-Fork wiki!
+# OpenMW Runtime Localization Fork
+
+Documentation for the Runtime Localization system.
+
+## Runtime Localization
+
+- [English documentation](Runtime-Localization-English)
+- [Dokumentacja polska](Runtime-Localization-Polski)
